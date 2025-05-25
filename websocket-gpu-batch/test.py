@@ -5,6 +5,8 @@ import websockets
 import sys
 import wave
 
+import utils.transport
+import utils.session
 async def run_test(uri):
     async with websockets.connect(uri) as websocket:
 
